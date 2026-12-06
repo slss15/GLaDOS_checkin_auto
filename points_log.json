@@ -1,11 +1,17 @@
 {
   "slss12@qq.com": {
     "total_points": 624,
-    "checkin_count": 97,
-    "last_checkin_date": "2026-12-05",
+    "checkin_count": 98,
+    "last_checkin_date": "2026-12-06",
     "last_points": 0,
-    "left_days": "327",
+    "left_days": "326",
     "recent": [
+      {
+        "date": "2026-12-06",
+        "points": 0,
+        "left_days": "326",
+        "message": "Cloudflare verification failed. Nothing was recorded — please retry."
+      },
       {
         "date": "2026-12-05",
         "points": 0,
@@ -58,12 +64,6 @@
         "date": "2026-11-26",
         "points": 0,
         "left_days": "336",
-        "message": "Cloudflare verification failed. Nothing was recorded — please retry."
-      },
-      {
-        "date": "2026-11-25",
-        "points": 0,
-        "left_days": "337",
         "message": "Cloudflare verification failed. Nothing was recorded — please retry."
       }
     ],
