@@ -4,8 +4,14 @@
     "checkin_count": 103,
     "last_checkin_date": "2026-12-12",
     "last_points": 0,
-    "left_days": "323",
+    "left_days": "322",
     "recent": [
+      {
+        "date": "2026-12-12",
+        "points": 0,
+        "left_days": "322",
+        "message": "Bot check-in is not allowed."
+      },
       {
         "date": "2026-12-12",
         "points": 0,
@@ -58,12 +64,6 @@
         "date": "2026-12-03",
         "points": 0,
         "left_days": "330",
-        "message": "Cloudflare verification failed. Nothing was recorded — please retry."
-      },
-      {
-        "date": "2026-12-02",
-        "points": 0,
-        "left_days": "331",
         "message": "Cloudflare verification failed. Nothing was recorded — please retry."
       }
     ],
