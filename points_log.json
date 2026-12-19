@@ -1,11 +1,17 @@
 {
   "slss12@qq.com": {
     "total_points": 624,
-    "checkin_count": 108,
-    "last_checkin_date": "2026-12-18",
+    "checkin_count": 109,
+    "last_checkin_date": "2026-12-19",
     "last_points": 0,
-    "left_days": "316",
+    "left_days": "315",
     "recent": [
+      {
+        "date": "2026-12-19",
+        "points": 0,
+        "left_days": "315",
+        "message": "Bot check-in is not allowed (-1 point)."
+      },
       {
         "date": "2026-12-18",
         "points": 0,
@@ -59,12 +65,6 @@
         "points": 0,
         "left_days": "324",
         "message": "今日已签到，明天再来"
-      },
-      {
-        "date": "2026-12-09",
-        "points": 0,
-        "left_days": "325",
-        "message": "Cloudflare verification failed. Nothing was recorded — please retry."
       }
     ],
     "current_points": 413
